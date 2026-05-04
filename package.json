@@ -1,0 +1,9 @@
+{
+  "name": "migration-task-generation-test",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "backend:dev": "uvicorn src.interfaces.http.fastapi_app:app --reload --port 8000",
+    "web:dev": "cd web && next dev"
+  }
+}

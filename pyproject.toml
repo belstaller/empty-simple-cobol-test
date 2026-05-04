@@ -1,0 +1,11 @@
+[tool.poetry]
+name = "migration-task-generation-test"
+version = "0.1.0"
+description = "Clean Architecture example with FastAPI backend and Next.js frontend"
+authors = ["Scaffold <scaffold@example.com>"]
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
